@@ -24,7 +24,7 @@ const Hero = () => {
           className="text-5xl md:text-7xl font-bold text-white mb-6 leading-tight tracking-tight"
         >
           Building digital experiences that{" "}
-          <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-blue-500">
+          <span className="text-transparent bg-clip-text bg-linear-to-r from-primary to-blue-500">
             matter.
           </span>
         </motion.h1>

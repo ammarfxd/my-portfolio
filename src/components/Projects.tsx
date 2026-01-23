@@ -130,9 +130,12 @@ const Projects: React.FC = () => {
   );
 };
 
-const ProjectCard: React.FC<{ project: Project; index: number }> = ({
+const ProjectCard = ({
   project,
   index,
+}: {
+  project: Project;
+  index: number;
 }) => {
   return (
     <motion.div
@@ -149,29 +152,29 @@ const ProjectCard: React.FC<{ project: Project; index: number }> = ({
           className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500"
         />
         {/* Overlay on hover */}
-        <div className="absolute inset-0 bg-[#121212]/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center gap-4 backdrop-blur-sm">
+        <div className="absolute inset-0 bg-background/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center gap-4 backdrop-blur-sm">
           <Button
             href={project.githubUrl}
             variant="outline"
-            className="!px-4 !py-2 text-sm bg-black/50 border-white/20 text-white hover:bg-primary hover:border-primary"
+            className="px-4! py-2! text-sm bg-black/50 border-white/20 text-white hover:bg-primary hover:border-primary"
           >
             Code
           </Button>
           <Button
             href={project.demoUrl}
             variant="primary"
-            className="!px-4 !py-2 text-sm"
+            className="px-4! py-2! text-sm"
           >
             Live Demo
           </Button>
         </div>
       </div>
 
-      <div className="p-6 flex flex-col flex-grow">
+      <div className="p-6 flex flex-col grow">
         <h3 className="text-xl font-bold text-white mb-2 group-hover:text-primary transition-colors">
           {project.title}
         </h3>
-        <p className="text-slate-400 text-sm leading-relaxed mb-6 flex-grow">
+        <p className="text-slate-400 text-sm leading-relaxed mb-6 grow">
           {project.description}
         </p>
         <div className="flex flex-wrap gap-2 mt-auto">

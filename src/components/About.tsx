@@ -35,8 +35,8 @@ const About = () => {
           </h3>
           <p className="text-slate-400 mb-6 leading-relaxed">
             I started my journey in web development 5 years ago, tinkering with
-            HTML and CSS in my dorm room. Fast forward to today, I've had the
-            privilege of building software for a
+            HTML and CSS in my dorm room. Fast forward to today, I&apos;ve had
+            the privilege of building software for a
             <span className="text-slate-200"> fintech startup</span>, a{" "}
             <span className="text-slate-200"> non-profit</span>, and various
             freelance clients.
@@ -103,18 +103,18 @@ const About = () => {
           {/* Decorative Circle */}
           <div className="absolute top-0 right-0 -mr-4 -mt-4 w-full h-full rounded-2xl border-2 border-primary/30 translate-x-4 translate-y-4 transition-transform group-hover:translate-x-2 group-hover:translate-y-2" />
 
-          <div className="relative rounded-2xl overflow-hidden aspect-[4/5] max-w-sm bg-surface">
+          <div className="relative rounded-2xl overflow-hidden aspect-4/5 max-w-sm bg-surface">
             <img
               src="https://picsum.photos/600/800?grayscale"
               alt="Daniel Ochi"
               className="w-full h-full object-cover filter grayscale hover:grayscale-0 transition-all duration-500"
             />
             {/* Overlay Gradient */}
-            <div className="absolute inset-0 bg-gradient-to-t from-[#121212] via-transparent to-transparent opacity-60" />
+            <div className="absolute inset-0 bg-linear-to-t from-background via-transparent to-transparent opacity-60" />
 
             {/* Tech Badges floating */}
             <div className="absolute bottom-6 left-6 right-6 flex justify-between items-end">
-              <div className="bg-[#121212]/80 backdrop-blur p-3 rounded-lg border border-white/10">
+              <div className="bg-background/80 backdrop-blur p-3 rounded-lg border border-white/10">
                 <p className="text-xs text-primary font-bold">Current Status</p>
                 <p className="text-sm text-white">Building cool things</p>
               </div>
